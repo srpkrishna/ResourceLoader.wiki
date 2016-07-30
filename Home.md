@@ -34,11 +34,13 @@ CacheManager manages cache for all urls. It uses NSCache so that system can free
   
 If image is not showing up then [click here](https://drive.google.com/open?id=0B_vz4SFNyTw2azd0akh5UXJTQWM)
 
-###Usage
+###Quick Start
 
 let resourceManager = ResourceManager.init(configuration: nil);
 resourceManager.getDataFor("http://example/image.png", withIdentifier:"MYClass",withUrlObserver: self);
 
 Confirm your class to UrlObserverDelegate and implement this method 
-func didFetchUrlData(urlString:String, data:NSData?, errorMessage:String) 
+func didFetchUrlData(urlString:String, data:NSData?, errorMessage:String)
+
+###Detailed explanation of API's is found in source code
   

@@ -29,10 +29,10 @@ CacheManager manages cache for all urls. It uses NSCache so that system can free
 
 
 ### Basic Architecture Diagram
-
-![Architecture](https://drive.google.com/open?id=0B_vz4SFNyTw2azd0akh5UXJTQWM)
-
-If image is not showing up then [https://drive.google.com/open?id=0B_vz4SFNyTw2azd0akh5UXJTQWM](click here)
+ 
+![Design](https://drive.google.com/open?id=0B_vz4SFNyTw2azd0akh5UXJTQWM)
+  
+If image is not showing up then [click here](https://drive.google.com/open?id=0B_vz4SFNyTw2azd0akh5UXJTQWM)
 
 ###Usage
 
